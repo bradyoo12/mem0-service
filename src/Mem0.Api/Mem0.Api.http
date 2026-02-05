@@ -1,0 +1,6 @@
+@Mem0.Api_HostAddress = http://localhost:5003
+
+GET {{Mem0.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
